@@ -1,0 +1,16 @@
+Loaded diseases.csv from /Users/srivivekchowdarymallampati/Documents/medicine app/backend/app.py/data/diseases.csv
+Loaded medicines.csv from /Users/srivivekchowdarymallampati/Documents/medicine app/backend/app.py/data/medicines.csv
+Loaded remedies.csv from /Users/srivivekchowdarymallampati/Documents/medicine app/backend/app.py/data/remedies.csv
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 144-962-166
+Loaded diseases.csv from /Users/srivivekchowdarymallampati/Documents/medicine app/backend/app.py/data/diseases.csv
+Loaded medicines.csv from /Users/srivivekchowdarymallampati/Documents/medicine app/backend/app.py/data/medicines.csv
+Loaded remedies.csv from /Users/srivivekchowdarymallampati/Documents/medicine app/backend/app.py/data/remedies.csv
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:277: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-c7sop6o9'}
+  warnings.warn(
